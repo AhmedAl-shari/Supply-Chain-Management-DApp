@@ -1,0 +1,13 @@
+{
+  "name": "blockchain2-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend for Supply Chain DApp using React.js and Ethers.js.",
+  "dependencies": {},
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  }
+} 

@@ -1,0 +1,11 @@
+{
+  "name": "blockchain2-backend",
+  "version": "1.0.0",
+  "description": "Backend for Supply Chain DApp using Hardhat and Solidity.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "author": "",
+  "license": "MIT"
+} 
